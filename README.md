@@ -1,37 +1,33 @@
-<div align="center>
+<a href="https://gadamsatti.github.io/cv/">
+  <img src="assets/aim.svg" width="100%" alt="Practical record of Gadamsetti Akhil. Aim: Production backends by trade. Machine learning by training." />
+</a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&background=FF209A00&center=true&vCenter=true&width=435&lines=Hey+there!!+I+am+Akhil+%F0%9F%91%8B)](https://git.io/typing-svg)
+### Hi, I'm Akhil.
 
-</div>
+I'm a **Senior Backend Developer at HCA Healthcare India**, building microservices and enterprise applications for complex healthcare systems. I've spent **6+ years** working across **.NET, Angular and SQL Server**, and I back that with formal AI training: a **Master's in AI & Machine Learning** from Liverpool John Moores University and a **PG Diploma in AI & ML** from IIT Bombay.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gadamsatti&hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=github_dark&locale=en&hide_border=true" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=gadamsatti&locale=en&hide_title=true&layout=compact&card_width=320&langs_count=5&theme=github_dark&hide_border=true" height="150" alt="languages graph"  />
-</div>
+Production backends by trade. Machine learning by training. Neither side is a hobby.
 
-###
+<img src="assets/record.svg" width="100%" alt="Index of experiments: Senior Backend Developer at HCA Healthcare India (current); Full Stack Developer at Uniquode Applications Specialists; Full Stack Developer at Cognizant; Business Development at Zolo Stays; Master's in AI and ML, Liverpool John Moores University; PG Diploma in AI and ML, IIT Bombay; B.Tech, Lovely Professional University. Apparatus: C#/.NET, Angular, SQL Server, microservices, Azure, Power Apps/BI/Automate; regression and classification models, data analysis." />
 
-<div align="center">
-  <a href="mailto:gadamsatti@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
+### Result
+
+Hiring for backend, full-stack or machine learning work? Let's talk.
+
+<p>
+  <a href="mailto:gadamsatti@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/stamp-email-dark.svg" />
+      <img src="assets/stamp-email.svg" height="96" alt="Email me: gadamsatti@gmail.com" />
+    </picture>
   </a>
-  <a href="https://www.linkedin.com/in/gadamsetti-akhil-89120b16a/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+  &nbsp;
+  <a href="https://gadamsatti.github.io/cv/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/stamp-cv-dark.svg" />
+      <img src="assets/stamp-cv.svg" height="96" alt="Read the full record: gadamsatti.github.io/cv" />
+    </picture>
   </a>
-</div>
+</p>
 
-###
-
-<div align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" width="42" alt="Csharp logo"  />                    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="30" width="42" alt="Dotnet logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="30" width="42" alt="Angular logo"  />                                           
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" width="42" alt="Azure Logo"  />
-
-</div>
-
-###
-
-
-
-###
+[LinkedIn](https://www.linkedin.com/in/gadamsetti-akhil-89120b16a/) · [Email](mailto:gadamsatti@gmail.com) · [CV](https://gadamsatti.github.io/cv/)
